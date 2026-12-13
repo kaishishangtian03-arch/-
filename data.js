@@ -1,9 +1,74 @@
 const data = {
-    "updated_at": "2026-12-13 00:08:05",
+    "updated_at": "2026-12-13 14:56:10",
     "routes": [
         {
             "route_name": "34号系統（大阪駅前 ➔ 守口車庫前）",
-            "buses": []
+            "buses": [
+                {
+                    "plan_cd": "103258",
+                    "route": "34号",
+                    "dep_time": "15:02",
+                    "arr_time": "15:32",
+                    "status": "発車前",
+                    "vehicle_number": "295"
+                },
+                {
+                    "plan_cd": "103259",
+                    "route": "34号",
+                    "dep_time": "15:08",
+                    "arr_time": "15:38",
+                    "status": "発車前",
+                    "vehicle_number": "317"
+                },
+                {
+                    "plan_cd": "101069",
+                    "route": "34号",
+                    "dep_time": "15:14",
+                    "arr_time": "15:44",
+                    "status": "発車前",
+                    "vehicle_number": "553"
+                },
+                {
+                    "plan_cd": "101070",
+                    "route": "34号",
+                    "dep_time": "15:20",
+                    "arr_time": "15:50",
+                    "status": "発車前",
+                    "vehicle_number": "579"
+                },
+                {
+                    "plan_cd": "101071",
+                    "route": "34号",
+                    "dep_time": "15:27",
+                    "arr_time": "15:57",
+                    "status": "発車前",
+                    "vehicle_number": "548"
+                },
+                {
+                    "plan_cd": "103260",
+                    "route": "34号",
+                    "dep_time": "15:34",
+                    "arr_time": "16:04",
+                    "status": "発車前",
+                    "vehicle_number": "298"
+                },
+                {
+                    "plan_cd": "103261",
+                    "route": "34号",
+                    "dep_time": "15:40",
+                    "arr_time": "16:11",
+                    "status": "発車前",
+                    "vehicle_number": "291"
+                },
+                {
+                    "plan_cd": "103262",
+                    "route": "34号",
+                    "dep_time": "15:45",
+                    "arr_time": "16:16",
+                    "status": "発車前",
+                    "vehicle_number": "294"
+                }
+            ]
         },
         {
             "route_name": "36号系統（大阪駅前 ➔ 地下鉄門真南）",
