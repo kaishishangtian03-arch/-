@@ -1,40 +1,80 @@
 const data = {
-    "updated_at": "2026-12-16 22:45:24",
+    "updated_at": "2026-12-17 06:56:47",
     "routes": [
         {
             "route_name": "34号系統（大阪駅前 ➔ 守口車庫前）",
             "buses": [
                 {
-                    "plan_cd": "103858",
+                    "plan_cd": "103726",
                     "route": "34号",
-                    "dep_time": "22:50",
-                    "arr_time": "23:17",
+                    "dep_time": "07:01",
+                    "arr_time": "07:28",
                     "status": "発車前",
-                    "vehicle_number": "361"
+                    "vehicle_number": "320"
                 },
                 {
-                    "plan_cd": "103859",
+                    "plan_cd": "103727",
                     "route": "34号",
-                    "dep_time": "23:00",
-                    "arr_time": "23:27",
+                    "dep_time": "07:08",
+                    "arr_time": "07:35",
                     "status": "発車前",
-                    "vehicle_number": "333"
+                    "vehicle_number": "300"
                 },
                 {
-                    "plan_cd": "103860",
+                    "plan_cd": "103728",
                     "route": "34号",
-                    "dep_time": "23:10",
-                    "arr_time": "23:37",
+                    "dep_time": "07:14",
+                    "arr_time": "07:41",
                     "status": "発車前",
-                    "vehicle_number": "285"
+                    "vehicle_number": "288"
                 },
                 {
-                    "plan_cd": "101279",
+                    "plan_cd": "103729",
                     "route": "34号",
-                    "dep_time": "23:20",
-                    "arr_time": "23:47",
+                    "dep_time": "07:19",
+                    "arr_time": "07:46",
                     "status": "発車前",
-                    "vehicle_number": "569"
+                    "vehicle_number": "312"
+                },
+                {
+                    "plan_cd": "103730",
+                    "route": "34号",
+                    "dep_time": "07:23",
+                    "arr_time": "07:50",
+                    "status": "発車前",
+                    "vehicle_number": "341"
+                },
+                {
+                    "plan_cd": "103731",
+                    "route": "34号",
+                    "dep_time": "07:27",
+                    "arr_time": "07:54",
+                    "status": "発車前",
+                    "vehicle_number": "344"
+                },
+                {
+                    "plan_cd": "101200",
+                    "route": "34号",
+                    "dep_time": "07:31",
+                    "arr_time": "07:58",
+                    "status": "発車前",
+                    "vehicle_number": "601"
+                },
+                {
+                    "plan_cd": "101201",
+                    "route": "34号",
+                    "dep_time": "07:35",
+                    "arr_time": "08:02",
+                    "status": "発車前",
+                    "vehicle_number": "583"
+                },
+                {
+                    "plan_cd": "103732",
+                    "route": "34号",
+                    "dep_time": "07:39",
+                    "arr_time": "08:06",
+                    "status": "発車前",
+                    "vehicle_number": "303"
                 }
             ]
         },
