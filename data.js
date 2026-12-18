@@ -1,5 +1,5 @@
 const data = {
-    "updated_at": "2026-12-19 00:07:35",
+    "updated_at": "2026-12-19 04:43:20",
     "routes": [
         {
             "route_name": "34号系統（大阪駅前 ➔ 守口車庫前）",
